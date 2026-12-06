@@ -4,22 +4,22 @@ import "testing"
 
 func TestSetAndGet(t *testing.T) {
 
-db := New()
+	db := New()
 
-db.Set("besked", []byte("hej"))
+	db.Set("besked", []byte("hej"))
 
-value, ok := db.Get("besked")
+	value, ok := db.Get("besked")
 
-if !ok {
+	if !ok {
 
- t.Fatal("forventede at finde nøglen besked")
+		t.Fatal("forventede at finde nøglen besked")
 
-}
+	}
 
-if string(value) != "hej" {
+	if string(value) != "hej" {
 
- t.Fatalf("fik %q, forventede %q", value, "hej")
+		t.Fatalf("fik %q, forventede %q", value, "hej")
 
-}
+	}
 
 }
