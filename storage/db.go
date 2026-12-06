@@ -5,7 +5,9 @@ type DB struct {
 }
 
 func New() *DB {
+
 	return &DB{
+
 		data: make(map[string][]byte),
 	}
 }
