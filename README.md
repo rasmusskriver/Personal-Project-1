@@ -41,7 +41,7 @@ fremtidig netværkskommunikation.
 ## Opgaver
 
 - [X] Initialisér et Go module
-- [ ] Opret projektets mappestruktur
+- [X] Opret projektets mappestruktur
 - [ ] Definér en DB struct
 - [ ] Implementér en constructor
 - [ ] Implementér SET
