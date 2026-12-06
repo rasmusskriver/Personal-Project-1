@@ -42,7 +42,7 @@ fremtidig netværkskommunikation.
 
 - [X] Initialisér et Go module
 - [X] Opret projektets mappestruktur
-- [ ] Definér en DB struct
+- [X] Definér en DB struct
 - [ ] Implementér en constructor
 - [ ] Implementér SET
 - [ ] Implementér GET
