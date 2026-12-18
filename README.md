@@ -13,6 +13,13 @@ Lærer: datastrukturer, filsystemer, serialisering, indeksering og performance.
 
 # BatDB – Personal Project
 
+## Udvikling
+
+Kør fra projektroden:
+
+- `go fmt ./...` – formatér Go-koden, inklusive testfiler.
+- `go test ./...` – kør tests i alle projektets pakker.
+
 ## Roadmap
 
 | Fase | Funktionalitet             |
@@ -117,7 +124,4 @@ Følgende implementeres først i senere faser:
 
 En fungerende in-memory key-value storage engine,
 der kan anvendes og testes direkte fra Go.
-
-
-
 
