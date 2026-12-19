@@ -5,11 +5,17 @@ type DB struct {
 }
 
 func New() *DB {
+
 	return &DB{
 		data: make(map[string][]byte),
 	}
+
 }
 
-func Set() {
-	print(test)
+func (db *DB) Set(key string, value []byte) {
+
+	db.data[key] = value
+
 }
+
+
