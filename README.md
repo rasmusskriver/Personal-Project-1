@@ -50,8 +50,8 @@ fremtidig netværkskommunikation.
 - [X] Opret projektets mappestruktur
 - [X] Definér en DB struct
 - [X] Implementér en constructor
-- [ ] Implementér SET
-- [ ] Implementér GET
+- [X] Implementér SET
+- [X] Implementér GET
 - [ ] Implementér DELETE
 - [ ] Implementér EXISTS
 - [ ] Implementér COUNT

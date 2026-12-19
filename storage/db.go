@@ -25,4 +25,3 @@ func (db *DB) Get(key string) ([]byte, bool) {
 	return value, exists
 
 }
-
