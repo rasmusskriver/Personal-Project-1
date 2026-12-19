@@ -32,7 +32,6 @@ Kør fra projektroden:
 | 6    | Concurrency                |
 | 7    | Crash recovery             |
 | 8    | Tests og benchmarks        |
-|      | **Samlet**                 |
 
 
 # Fase 1 – In-memory storage
