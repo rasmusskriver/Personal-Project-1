@@ -18,4 +18,11 @@ func (db *DB) Set(key string, value []byte) {
 
 }
 
+func (db *DB) Get(key string) ([]byte, bool) {
+
+	value, exists := db.data[key]
+
+	return value, exists
+
+}
 
