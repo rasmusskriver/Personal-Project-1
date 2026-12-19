@@ -12,7 +12,6 @@ Lærer: datastrukturer, filsystemer, serialisering, indeksering og performance.
 > klient over netværket.
 
 # BatDB – Personal Project
-test
 
 ## Udvikling
 
@@ -51,7 +50,7 @@ fremtidig netværkskommunikation.
 - [X] Initialisér et Go module
 - [X] Opret projektets mappestruktur
 - [X] Definér en DB struct
-- [ ] Implementér en constructor
+- [X] Implementér en constructor
 - [ ] Implementér SET
 - [ ] Implementér GET
 - [ ] Implementér DELETE
@@ -117,12 +116,7 @@ Følgende implementeres først i senere faser:
 - Crash recovery
 - TCP-server
 
-## Estimeret arbejdstid
-
-2 timer.
-
 ## Milepæl
 
 En fungerende in-memory key-value storage engine,
 der kan anvendes og testes direkte fra Go.
-
