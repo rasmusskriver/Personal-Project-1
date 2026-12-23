@@ -52,7 +52,7 @@ fremtidig netværkskommunikation.
 - [X] Implementér en constructor
 - [X] Implementér SET
 - [X] Implementér GET
-- [ ] Implementér DELETE
+- [X] Implementér DELETE
 - [ ] Implementér EXISTS
 - [ ] Implementér COUNT
 - [ ] Skriv unit tests

@@ -1,6 +1,9 @@
 package storage
 
-import "testing"
+import (
+	"fmt"
+	"testing"
+)
 
 func TestSetAndGet(t *testing.T) {
 
@@ -45,6 +48,28 @@ func TestSetSlice(t *testing.T) {
 	if string(value) != "hej" {
 
 		t.Fatalf("fik %q, forventede %q", value, "hej")
+
+	}
+
+}
+
+func TestDelete(t *testing.T) {
+
+	db := New()
+
+	value := []byte("hej")
+
+	db.Set("besked", value)
+
+	db.Delete("besked")
+
+	_, ok := db.Get("besked")
+
+	fmt.Printf("ignorer blot så fmt bliver brugt")
+
+	if ok != false {
+
+		t.Fatal("Fuck det virker, den findes ikke")
 
 	}
 
