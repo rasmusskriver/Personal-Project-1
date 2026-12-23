@@ -1,19 +1,43 @@
 # BatDB
 
-BatDB is an in-memory key-value database written from scratch in Go.
-It supports storing, retrieving, deleting and counting key-value pairs.
+A lightweight key-value database written from scratch in Go.
 
-## Getting started
+## About
+
+BatDB is a personal project built as part of the
+[Boot.dev](https://www.boot.dev/) backend development course.
+
+The goal is to gain a deeper understanding of database internals
+by building a key-value database from scratch, using only the Go
+standard library.
+
+The project explores data structures, serialization, file systems,
+indexing and performance optimization.
+
+| Operation | Description                        |
+| --------- | ---------------------------------- |
+| Set       | Store or overwrite a key-value pair |
+| Get       | Retrieve a value by key            |
+| Delete    | Remove a key-value pair            |
+| Exists    | Check whether a key exists         |
+| Count     | Return the total number of keys    |
+
+## Getting Started
 
 ### Prerequisites
 
 - Go
 
+Developed and tested with `go1.27.5-X:nodwarf5` on Linux (amd64).
+I use Arch, btw.
+
+Compatibility with earlier Go versions has not been verified.
+
 ### Clone the repository
 
 ```bash
 git clone https://github.com/rasmusskriver/Personal-Project-1.git
-cd batdb
+cd Personal-Project-1
 ```
 
 ### Run tests
