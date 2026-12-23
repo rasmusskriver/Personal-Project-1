@@ -28,12 +28,12 @@ BatDB is currently in early development.
 
 The high-level plan for the project, in order:
 
-| # | Step                       | Status |
-|---|----------------------------|--------|
-| 1 | In-memory storage engine   | 🚧     |
-| 2 | Command-line interface     | ❌     |
-| 3 | Persistent storage         | ❌     |
-| 4 | Performance optimization   | ❌     |
-| 5 | Concurrency support        | ❌     |
-| 6 | Crash recovery             | ❌     |
-| 7 | Network access             | ❌     |
+|  #  | Step                     | Status |
+| :-: | ------------------------ | :----: |
+|  1  | In-memory storage engine |   ✅   |
+|  2  | Command-line interface   |   ❌   |
+|  3  | Persistent storage       |   ❌   |
+|  4  | Performance optimization |   ❌   |
+|  5  | Concurrency support      |   ❌   |
+|  6  | Crash recovery           |   ❌   |
+|  7  | Network access           |   ❌   |
