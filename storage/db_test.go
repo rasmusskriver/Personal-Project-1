@@ -78,7 +78,7 @@ func TestExists(t *testing.T) {
 
 	db.Set("besked", value)
 
-	t.Log(db.Exists("besked"))
+	// t.Log(db.Exists("besked"))
 	if db.Exists("besked") == false {
 		t.Fatal("Exists fejl")
 	}
@@ -87,8 +87,27 @@ func TestExists(t *testing.T) {
 
 	if db.Exists("besked") == true {
 
-		t.Log(db.Exists("besked"))
+		// t.Log(db.Exists("besked"))
 		t.Fatal("Exists fejl")
+	}
+
+}
+
+
+func TestCount(t *testing.T) {
+
+	db := New()
+
+	value := []byte("hej")
+
+	db.Set("besked1", value)
+	db.Set("besked2", value)
+	db.Set("besked3", value)
+
+	// t.Log(len(db.data))
+
+	if db.Count() != 3 {
+		t.Fatal("Count fejl")
 	}
 
 }

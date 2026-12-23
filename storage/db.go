@@ -40,3 +40,12 @@ func (db *DB) Exists(key string) bool {
 	return exists
 
 }
+
+
+func (db *DB) Count() int {
+
+	value := len(db.data)
+
+	return value
+
+}

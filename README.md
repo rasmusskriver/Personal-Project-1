@@ -54,7 +54,7 @@ fremtidig netværkskommunikation.
 - [X] Implementér GET
 - [X] Implementér DELETE
 - [X] Implementér EXISTS
-- [ ] Implementér COUNT
+- [X] Implementér COUNT
 - [ ] Skriv unit tests
 
 ## Funktionelle krav
