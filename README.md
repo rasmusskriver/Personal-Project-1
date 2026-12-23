@@ -7,6 +7,15 @@ A lightweight key-value database written from scratch in Go.
 BatDB is a personal project built as part of the
 [Boot.dev](https://www.boot.dev/) backend development course.
 
+Huge shoutout to Boot.dev, btw, for creating quality educational
+content in a world full of AI slop. And no, I wasn't paid to say that.
+
+> The name BatDB was inspired by a joke I heard from
+> [ThePrimeagen](https://www.youtube.com/@ThePrimeagen)
+> about the first commit being parentless.
+> Since this is my first project, it's parentless too.
+> Just like Batman. Maybe i killed the joke by explaining, well.
+
 The goal is to gain a deeper understanding of database internals
 by building a key-value database from scratch, using only the Go
 standard library.
