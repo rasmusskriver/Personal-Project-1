@@ -22,16 +22,18 @@ cd batdb
 go test ./...
 ```
 
-## Roadmap
+## Roadmap and Status
 
-- [x] In-memory storage
-- [X] Unit tests
-- [ ] Command-line interface (CLI)
-- [ ] Persistent storage
-- [ ] Benchmarks
-- [ ] In-memory indexing
-- [ ] Log compaction
-- [ ] Concurrency support
-- [ ] Crash recovery
-- [ ] TCP server
-- [ ] Standalone network client
+BatDB is currently in early development.
+
+The high-level plan for the project, in order:
+
+| # | Step                       | Status |
+|---|----------------------------|--------|
+| 1 | In-memory storage engine   | 🚧     |
+| 2 | Command-line interface     | ❌     |
+| 3 | Persistent storage         | ❌     |
+| 4 | Performance optimization   | ❌     |
+| 5 | Concurrency support        | ❌     |
+| 6 | Crash recovery             | ❌     |
+| 7 | Network access             | ❌     |
