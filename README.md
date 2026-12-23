@@ -25,8 +25,13 @@ go test ./...
 ## Roadmap
 
 - [x] In-memory storage
+- [X] Unit tests
+- [ ] Command-line interface (CLI)
 - [ ] Persistent storage
+- [ ] Benchmarks
 - [ ] In-memory indexing
 - [ ] Log compaction
 - [ ] Concurrency support
-- [ ] Tests and benchmarks
+- [ ] Crash recovery
+- [ ] TCP server
+- [ ] Standalone network client
