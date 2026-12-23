@@ -1,121 +1,32 @@
-# Choose an idea
+# BatDB
 
-1. Byg egen lille database
+BatDB is an in-memory key-value database written from scratch in Go.
+It supports storing, retrieving, deleting and counting key-value pairs.
 
-En persistent key-value database, der gemmer data direkte i binære filer uden PostgreSQL eller SQLite.
-Lærer: datastrukturer, filsystemer, serialisering, indeksering og performance.
+## Getting started
 
-## Fremtidige udvidelser
+### Prerequisites
 
-> Implementér en TCP-server oven på databasen, så BatDB
-> kan hostes på Server og tilgås via en selvstændig
-> klient over netværket.
+- Go
 
-# BatDB – Personal Project
+### Clone the repository
 
-## Udvikling
+```bash
+git clone https://github.com/<username>/batdb.git
+cd batdb
+```
 
-Kør fra projektroden:
+### Run tests
 
-- `go fmt ./...` – formatér Go-koden, inklusive testfiler.
-- `go test ./...` – kør tests i alle projektets pakker.
+```bash
+go test ./...
+```
 
 ## Roadmap
 
-| Fase | Funktionalitet             |
-| ---- | -------------------------- |
-| 1    | In-memory storage          |
-| 2    | CLI og kommandoer          |
-| 3    | Persistent binært filformat|
-| 4    | In-memory indeks           |
-| 5    | Log compaction             |
-| 6    | Concurrency                |
-| 7    | Crash recovery             |
-| 8    | Tests og benchmarks        |
-
-
-# Fase 1 – In-memory storage
-
-## Formål
-
-Implementér en simpel key-value storage engine i Go,
-hvor alle data opbevares i hukommelsen.
-
-Storage engine skal fungere uafhængigt af CLI og
-fremtidig netværkskommunikation.
-
-## Opgaver
-
-- [X] Initialisér et Go module
-- [X] Opret projektets mappestruktur
-- [X] Definér en DB struct
-- [X] Implementér en constructor
-- [X] Implementér SET
-- [X] Implementér GET
-- [X] Implementér DELETE
-- [X] Implementér EXISTS
-- [X] Implementér COUNT
-- [ ] Skriv unit tests
-
-## Funktionelle krav
-
-| Kommando | Funktion                         |
-| -------- | -------------------------------- |
-| SET      | Gem eller overskriv en key-value |
-| GET      | Hent værdien for en key          |
-| DELETE   | Slet en eksisterende key         |
-| EXISTS   | Kontrollér, om en key eksisterer |
-| COUNT    | Returnér antallet af keys        |
-
-## Tekniske krav
-
-- Brug Go's standardbibliotek.
-- Keys repræsenteres som string.
-- Values repræsenteres som []byte.
-- Storage engine skal være uafhængig af CLI.
-- Alle data opbevares i hukommelsen.
-- Ingen eksterne dependencies.
-
-## Overvejelser
-
-- Hvilken datastruktur skal anvendes?
-- Hvorfor anvende pointer receivers?
-- Hvorfor anvende []byte frem for string?
-- Hvordan håndteres ikke-eksisterende keys?
-- Hvordan håndteres overskrivning af values?
-- Hvordan undgås utilsigtet ændring af gemte byte slices?
-
-## Testscenarier
-
-- [ ] Gem og hent en value
-- [ ] Overskriv en eksisterende value
-- [ ] Hent en ikke-eksisterende key
-- [ ] Slet en eksisterende key
-- [ ] Slet en ikke-eksisterende key
-- [ ] Kontrollér, om en key eksisterer
-- [ ] Kontrollér antallet af keys
-- [ ] Gem og hent en tom value
-- [ ] Kontrollér ejerskab af byte slices
-
-## Definition of Done
-
-- Alle funktionelle krav er implementeret.
-- Alle unit tests består med go test ./...
-- Storage engine fungerer uafhængigt af CLI.
-- Implementeringen er forstået og dokumenteret.
-
-## Afgrænsning
-
-Følgende implementeres først i senere faser:
-
-- CLI
-- Persistence
-- Indeksering af diskdata
-- Concurrency
-- Crash recovery
-- TCP-server
-
-## Milepæl
-
-En fungerende in-memory key-value storage engine,
-der kan anvendes og testes direkte fra Go.
+- [x] In-memory storage
+- [ ] Persistent storage
+- [ ] In-memory indexing
+- [ ] Log compaction
+- [ ] Concurrency support
+- [ ] Tests and benchmarks
