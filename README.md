@@ -12,7 +12,7 @@ It supports storing, retrieving, deleting and counting key-value pairs.
 ### Clone the repository
 
 ```bash
-git clone https://github.com/rasmusskriver/batdb.git
+git clone https://github.com/rasmusskriver/Personal-Project-1.git
 cd batdb
 ```
 
