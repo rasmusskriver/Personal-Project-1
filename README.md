@@ -53,7 +53,7 @@ fremtidig netværkskommunikation.
 - [X] Implementér SET
 - [X] Implementér GET
 - [X] Implementér DELETE
-- [ ] Implementér EXISTS
+- [X] Implementér EXISTS
 - [ ] Implementér COUNT
 - [ ] Skriv unit tests
 

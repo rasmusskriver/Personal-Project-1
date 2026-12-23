@@ -1,9 +1,6 @@
 package storage
 
-import (
-	"fmt"
-	"testing"
-)
+import "testing"
 
 func TestSetAndGet(t *testing.T) {
 
@@ -65,12 +62,33 @@ func TestDelete(t *testing.T) {
 
 	_, ok := db.Get("besked")
 
-	fmt.Printf("ignorer blot så fmt bliver brugt")
-
 	if ok != false {
 
 		t.Fatal("Fuck det virker, den findes ikke")
 
+	}
+
+}
+
+func TestExists(t *testing.T) {
+
+	db := New()
+
+	value := []byte("hej")
+
+	db.Set("besked", value)
+
+	t.Log(db.Exists("besked"))
+	if db.Exists("besked") == false {
+		t.Fatal("Exists fejl")
+	}
+
+	db.Delete("besked")
+
+	if db.Exists("besked") == true {
+
+		t.Log(db.Exists("besked"))
+		t.Fatal("Exists fejl")
 	}
 
 }
